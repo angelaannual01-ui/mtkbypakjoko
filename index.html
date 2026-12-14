@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Remedial Matematika</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Remedial Matematika</h1>
+    <p>SMK Muhammadiyah 1 Yogyakarta</p>
+    <nav id="mainNav">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#materi">Materi</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+    <button id="menuToggle" class="menu-toggle">Menu</button>
+  </header>
+
+  <main>
+    <section id="beranda" class="beranda">
+      <h2>Selamat Datang di Website Remedial</h2>
+      <p>Website ini dibuat untuk membantu siswa belajar Matematika. Di sini ada beberapa materi dan latihan soal yang bisa dikerjakan.</p>
+      <a class="tombol" href="#materi">Lihat Materi</a>
+    </section>
+
+    <section id="tentang">
+      <h2>Tentang Website</h2>
+      <div class="tentang-isi">
+        <img class="teacher-photo" src="https://remed-adit.netlify.app/Foto%20guru.png" alt="Foto Bapak Joko Supriyanto">
+        <div>
+          <p>Website ini berisi materi dan quiz Matematika dari Bapak Joko Supriyanto, guru Matematika di SMK Muhammadiyah 1 Yogyakarta.</p>
+          <p>Website ini digunakan sebagai tambahan belajar agar siswa bisa mengulang materi dan mencoba mengerjakan soal.</p>
+          <p><b>Nama Guru:</b> Bapak Joko Supriyanto<br><b>Pelajaran:</b> Matematika</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="materi">
+      <h2>Materi Pelajaran</h2>
+      <p>Silakan pilih materi yang ingin dipelajari.</p>
+      <div class="material-grid">
+        <div class="material-card">
+          <h3>1. Persamaan dan Fungsi</h3>
+          <p>Mempelajari persamaan, variabel, dan fungsi sederhana.</p>
+          <button data-topic="fungsi">Baca Materi</button>
+        </div>
+        <div class="material-card">
+          <h3>2. Perbandingan</h3>
+          <p>Mempelajari perbandingan senilai dan berbalik nilai.</p>
+          <button data-topic="perbandingan">Baca Materi</button>
+        </div>
+        <div class="material-card">
+          <h3>3. Statistika Dasar</h3>
+          <p>Mempelajari mean, median, dan modus.</p>
+          <button data-topic="statistika">Baca Materi</button>
+        </div>
+      </div>
+      <div class="topic-panel" id="topicPanel" hidden>
+        <button id="panelClose" class="close-button">Tutup</button>
+        <h3 id="topicTitle"></h3>
+        <p id="topicDescription"></p>
+        <h4>Contoh Soal</h4>
+        <p id="topicExample"></p>
+        <p id="topicExplanation"></p>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>Quiz Matematika</h2>
+      <p>Kerjakan soal berikut dengan memilih salah satu jawaban.</p>
+      <div class="quiz-box">
+        <p id="questionCount">Soal 1 dari 5</p>
+        <div class="progress-track"><span id="progressBar"></span></div>
+        <div id="quizContent">
+          <h3 id="questionText"></h3>
+          <div id="answerList" class="answer-list"></div>
+          <button id="nextQuestion" disabled>Selanjutnya</button>
+        </div>
+        <div id="quizResult" hidden>
+          <h3 id="resultScore"></h3>
+          <p id="resultMessage"></p>
+          <button id="restartQuiz">Ulangi Quiz</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Dzulfikar Rasyid Munggaran</p>
+    <p>Website Remedial Matematika - SMK Muhammadiyah 1 Yogyakarta</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

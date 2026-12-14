@@ -1,0 +1,210 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #202020;
+  color: #eeeeee;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #303030;
+  text-align: center;
+  padding: 20px 15px;
+  border-bottom: 2px solid #a8754f;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+header p {
+  margin: 3px 0 15px;
+  color: #cccccc;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+}
+
+nav a:hover {
+  color: #d6a078;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+section {
+  background-color: #2c2c2c;
+  padding: 25px;
+  margin-bottom: 20px;
+  border: 1px solid #484848;
+}
+
+h2 {
+  color: #d6a078;
+  margin-top: 0;
+}
+
+.beranda {
+  padding: 45px 25px;
+  text-align: center;
+}
+
+.beranda p {
+  max-width: 650px;
+  margin: 10px auto 20px;
+}
+
+.tombol,
+button {
+  display: inline-block;
+  background-color: #a8754f;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover,
+.tombol:hover {
+  background-color: #895b3b;
+}
+
+button:disabled {
+  background-color: #666666;
+  cursor: not-allowed;
+}
+
+.tentang-isi {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.teacher-photo {
+  width: 170px;
+  height: auto;
+  border: 3px solid #555555;
+}
+
+.material-grid {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.material-card {
+  flex: 1;
+  background-color: #383838;
+  border: 1px solid #555555;
+  padding: 15px;
+}
+
+.material-card h3 {
+  font-size: 17px;
+}
+
+.topic-panel {
+  margin-top: 20px;
+  padding: 18px;
+  background-color: #383838;
+  border: 1px solid #a8754f;
+}
+
+.close-button {
+  float: right;
+}
+
+.quiz-box {
+  max-width: 650px;
+  padding: 20px;
+  background-color: #383838;
+  border: 1px solid #555555;
+}
+
+.progress-track {
+  height: 8px;
+  background-color: #555555;
+  margin-bottom: 20px;
+}
+
+.progress-track span {
+  display: block;
+  height: 8px;
+  width: 20%;
+  background-color: #d6a078;
+}
+
+.answer-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.answer-option {
+  background-color: #505050;
+  text-align: left;
+}
+
+.answer-option.selected {
+  background-color: #805b40;
+  border: 2px solid #d6a078;
+}
+
+footer {
+  background-color: #303030;
+  text-align: center;
+  padding: 15px;
+  color: #cccccc;
+  font-size: 13px;
+  border-top: 2px solid #a8754f;
+}
+
+footer p {
+  margin: 4px;
+}
+
+@media (max-width: 650px) {
+  main {
+    width: 94%;
+  }
+
+  .tentang-isi,
+  .material-grid {
+    display: block;
+  }
+
+  .teacher-photo {
+    margin-bottom: 12px;
+  }
+
+  .material-card {
+    margin-bottom: 12px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .answer-list {
+    grid-template-columns: 1fr;
+  }
+}
